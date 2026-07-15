@@ -1,46 +1,80 @@
-# git-shoppingmall-study
+# 🛒 Git 협업 실습: 쇼핑몰 웹사이트 구축 프로젝트
+> **Git과 GitHub을 활용한 협업 프로세스 학습을 위한 프로젝트입니다.**
 
-**상황**: 여러분은 이제 막 창업한 쇼핑몰의 초기 개발팀입니다. 두 명의 개발자(Dev1, Dev2)가 협업하여 웹사이트의 기본 뼈대를 만들어야 합니다. 아래 시나리오에 따라 Git을 이용하여 프로젝트를 완수하세요.
+![Git Banner](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Banner](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Java Banner](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### 🚩 Mission 1: 프로젝트 기초 공사 (공통)
-**상황**: 팀장이 프로젝트 저장소를 생성하고 기본 안내 파일을 만들었습니다.
-1. `shoppingmall`이라는 폴더를 만들고 그 안에서 Git을 시작하세요.
-2. 프로젝트 소개를 담은 `README.md` 파일을 생성하고, 첫 번째 커밋을 남기세요.
-3. (선택) GitHub 원격 저장소를 연결하고 `master` 브랜치에 푸시하세요.
+---
 
-### 🚩 Mission 2: 업무 계획 세우기 (GitHub)
-**상황**: 무작정 코딩하기 전에, 무엇을 만들지 계획을 세워야 합니다. (GitHub 웹 페이지에서 수행)
-1. **Milestone 생성**: `Milestone 1: 쇼핑몰 기본 뼈대 구축`을 생성하세요.
-2. **Issue 등록**: 아래의 할 일 목록을 이슈로 등록하고, 위에서 만든 마일스톤에 할당하세요.
-    *   `Issue #1`: 메인 페이지 구현 (담당: Dev1)
-    *   `Issue #2`: 회원가입 페이지 구현 (담당: Dev1)
-    *   `Issue #3`: 상품 소개 페이지 구현 (담당: Dev2)
-    *   `Issue #4`: 결제 시스템 구현 (담당: Dev2)
+## 📌 1. 프로젝트 개요
+본 프로젝트는 Git의 핵심 명령어와 GitHub의 협업 도구(Issue, Milestone, Pull Request)를 익히기 위해 진행되는 **가상 쇼핑몰 구축 프로젝트**입니다.
 
-### 🚩 Mission 3: Developer 1의 기능 구현
-**상황**: Dev1은 메인, 회원가입, 구매후기 페이지를 담당합니다.
-1. `developer1`이라는 이름의 브랜치를 만들고 이동하세요.
-2. `main.html` 파일을 만들고 "Main Page - Welcome to our Shop (Dev1)"라고 적은 뒤, **이슈 #1번을 언급하며** 커밋하세요.
-3. `signup.html`과 `review.html` 파일을 각각 생성하고 커밋하세요.
-4. 작업한 내용을 원격 저장소의 `developer1` 브랜치에 푸시하세요.
+### 🎯 학습 목표
+- [x] Git 브랜치 전략(Branching Strategy) 이해
+- [x] 충돌(Conflict) 발생 및 해결 과정 체험
+- [x] GitHub 이슈 및 마일스톤을 통한 일정 관리
+- [x] 버전 관리(Tagging) 및 문서화(Wiki) 실습
 
-### 🚩 Mission 4: Developer 2의 기능 구현
-**상황**: Dev2는 상품소개, 결제, 배송안내 페이지를 담당합니다.
-1. 다시 `master` 브랜치로 돌아온 뒤, `developer2` 브랜치를 만들어 이동하세요.
-2. **[주의]** Dev1이 만든 메인 페이지를 수정해야 합니다. `main.html` 파일을 만들고 "Main Page - Welcome to our Shop (Dev2)"라고 적은 뒤 커밋하세요.
-3. `product.html`, `payment.html`, `delivery.html` 파일을 각각 생성하고 커밋하세요.
-4. 작업한 내용을 원격 저장소의 `developer2` 브랜치에 푸시하세요.
+---
 
-### 🚩 Mission 5: 통합 및 충돌 해결 (하이라이트)
-**상황**: 이제 각자 만든 기능을 하나로 합칠 시간입니다. 하지만 같은 파일을 수정해서 충돌이 발생합니다!
-1. `master` 브랜치로 이동하세요.
-2. 먼저 `developer1` 브랜치를 병합(merge)하세요.
-3. 이어서 `developer2` 브랜치를 병합하세요. **(이때 `main.html`에서 충돌이 발생할 것입니다!)**
-4. **충돌 해결**: `main.html` 파일을 열어 충돌 마커를 제거하고, 내용을 "Main Page - Final Version"으로 수정한 뒤 저장하세요.
-5. 해결된 파일을 스테이징하고, "conflict 해결" 메시지와 함께 커밋하여 병합을 완료하세요.
-6. 최종 결과를 원격 저장소의 `master`에 푸시하세요.
+## 👥 2. 팀원 및 역할 분담
+| 이름 | 역할 | 담당 기능 | 상태 |
+| :--- | :--- | :--- | :---: |
+| **Developer 1** | Frontend | 메인, 회원가입, 구매후기 페이지 | ✅ 완료 |
+| **Developer 2** | Frontend | 상품소개, 결제, 배송안내 페이지 | ✅ 완료 |
 
-### 🚩 Mission 6: 버전 마킹 및 마무리
-**상황**: 드디어 v0.1.0 버전이 완성되었습니다. 배포를 위해 표시를 남기세요.
-1. 현재 상태에 `v0.1.0`이라는 태그를 생성하고, 메시지로 "shoppingmall v0.1.0 release"라고 적으세요.
-2. 생성된 태그를 확인하고, 원격 저장소에 푸시하여 마무리하세요.
+---
+
+## 🛠 3. 개발 환경 및 기술 스택
+- **OS**: Windows 10 / macOS
+- **IDE**: Eclipse 4.5 Mars / IntelliJ IDEA
+- **Version Control**: Git 2.x
+- **Platform**: GitHub
+
+---
+
+## 🚀 4. 주요 작업 흐름 (Workflow)
+
+### 🔄 협업 프로세스
+1. **Issue 생성**: 구현할 기능을 이슈로 등록
+2. **Branch 생성**: `git checkout -b feature/기능명`
+3. **작업 및 커밋**: `git commit -m "feat: 기능 구현 (#이슈번호)"`
+4. **Push 및 PR**: 원격 저장소에 푸시 후 Pull Request 생성
+5. **Merge**: 코드 리뷰 후 `master` 브랜치에 병합
+
+### 💻 핵심 명령어 메모
+bash
+# 브랜치 생성 및 이동
+git checkout -b developer1
+
+# 변경 사항 저장
+git add .
+git commit -m "feat: 메인 페이지 추가"
+
+# 원격 저장소 반영
+git push origin developer1
+
+---
+
+## ⚠️ 5. 트러블 슈팅 (Trouble Shooting)
+> **충돌(Conflict) 발생 시 해결 방법**
+
+1. 충돌이 발생한 파일을 연다.
+2. 아래의 마커를 확인하여 코드를 수정한다.
+   - `<<<<<<< HEAD` : 현재 브랜치의 변경 사항
+   - `=======` : 구분선
+   - `>>>>>>> branch-name` : 합치려는 브랜치의 변경 사항
+3. 수정 후 `git add` $\rightarrow$ `git commit` 순으로 진행한다.
+
+---
+
+## 📅 6. 프로젝트 일정 (Milestone)
+- **Milestone 1**: 쇼핑몰 기본 뼈대 구축 $\rightarrow$ `2023-10-27`까지
+- **Milestone 2**: 상세 기능 구현 및 테스트 $\rightarrow$ `2023-11-05`까지
+
+---
+
+## 📜 License
+This project is for educational purposes.
+
