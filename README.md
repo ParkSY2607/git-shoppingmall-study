@@ -1,5 +1,5 @@
 # 🛒 Git 협업 실습: 쇼핑몰 웹사이트 구축 프로젝트
-> **Git과 GitHub을 활용한 협업 프로세스 학습을 위한 프로젝트입니다.**
+> **Git과 GitHub을 활용한 협업 프로세스 학습을 위한 프로젝트입니다....**
 
 ![Git Banner](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Banner](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
